@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto Mono", monospace;
+}
+
+body {
+  background: linear-gradient(160deg, #ffedd5, #fecaca);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #1e293b;
+}
+
+.dashboard {
+  background: #f9fafb;
+  border-radius: 15px;
+  padding: 40px;
+  width: 360px;
+  text-align: center;
+  box-shadow: 0 8px 0 #cbd5e1, 0 12px 30px rgba(0, 0, 0, 0.15);
+  border: 3px solid #475569;
+  position: relative;
+}
+
+.dashboard::before {
+  content: "⚙️";
+  font-size: 1.2rem;
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  opacity: 0.4;
+}
+
+h1 {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  color: #1e293b;
+  text-transform: uppercase;
+  border-bottom: 3px solid #475569;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.status-panel {
+  margin-bottom: 30px;
+  background: #e2e8f0;
+  border-radius: 10px;
+  padding: 15px;
+  border: 2px dashed #475569;
+}
+
+.status-panel p {
+  margin: 10px 0;
+  font-size: 16px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.status-panel span {
+  display: inline-block;
+  margin-left: 5px;
+  color: #334155;
+  font-weight: 700;
+}
+
+#status.Running {
+  color: #15803d;
+}
+
+#status.Stopped {
+  color: #b91c1c;
+}
+
+.button-panel {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.btn {
+  border: none;
+  width: 140px;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 4px #334155;
+}
+
+.start {
+  background: #22c55e;
+  color: #fff;
+}
+
+.stop {
+  background: #ef4444;
+  color: #fff;
+}
+
+.accelerate {
+  background: #3b82f6;
+  color: #fff;
+}
+
+.brake {
+  background: #facc15;
+  color: #111827;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+.btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px #334155;
+}
+
+
+.dashboard::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 20px;
+  right: 20px;
+  height: 8px;
+  background: linear-gradient(to right, #334155, #64748b, #334155);
+  border-radius: 4px;
+}
